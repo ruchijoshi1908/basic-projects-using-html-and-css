@@ -1,13 +1,19 @@
-<style>
+
     .subscribe-button{
         background-color:rgb(204, 1, 1);
         color:white;
         border:none;
-        height:36px;
-        width:105px;
+        padding-left:20px;
+        padding-right:20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
         border-radius:2px;
         cursor:pointer;
         margin-right:8px;
+        vertical-align: top;
+    }
+    .subscribe-button:hover{
+        opacity:0.8;
     }
     .join-button{
         background-color:white;
@@ -15,32 +21,30 @@
         border-color:rgb(95, 131, 240);
         border-style:solid;
         border-width:1px;
-        height:36px;
-        width:60px;
+        padding-left:20px;
+        padding-right:20px;
+        padding-top: 9px;
+        padding-bottom: 9px;
         border-radius:2px;
         cursor:pointer;
         margin-right:8px;
 
     }
+    .join-button:hover{
+        background:rgb(29, 155, 240);
+        color:white;
+    }
     .tweet-button{
-        background-color:rgb(50, 147, 237);
+        background-color:rgb(29, 155, 240);
         color:white;
         border:none;
         border-radius:20px;
-        width:70px;
-        height:36px;
+        padding-left:20px;
+        padding-right:20px;
+        padding-top: 10px;
+        padding-bottom: 10px;
         font-weight:bold;
         font-size:15px;
         cursor:pointer;
         margin-right:8px;
     }
-</style>
-<button class="subscribe-button">
-    SUBSCRIBE
-</button>
-<button class="join-button">
-    JOIN
-</button>
-<button class="tweet-button">
-    Tweet
-</button>
